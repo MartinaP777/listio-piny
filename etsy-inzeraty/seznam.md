@@ -11,3 +11,4 @@ Každá složka = jeden inzerát, fotky přesně tak, jak jsou na Etsy (fotka 1 
 | v12 červené růže | 4515155048 | DAHLa4SiYJc | DAHLa4CeSDY | 29. 11. 2026 | stejně jako v15 |
 | v11 bílé růže | 4509037849 | DAHKHKI4goU | DAHKHK5CWuc | 29. 11. 2026 | stejně jako v15 |
 | v10 krémová | 4507749264 | DAHKGwSdDMY | DAHKG0UZ4ls | 29. 11. 2026 | stejně jako v15 |
+| v8 černá a zlatá | 4500974020 | DAHIUQubPfo | DAHIUYbkgLs | 29. 11. 2026 | stejně jako v15 |
