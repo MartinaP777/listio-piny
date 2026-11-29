@@ -1,0 +1,7 @@
+# Fotky inzerátů Listio na Etsy (Ú2, rok 2027)
+
+Každá složka = jeden inzerát, fotky přesně tak, jak jsou na Etsy (fotka 1 = hlavní, pokud není ve složce, zůstala původní).
+
+| Verze | Inzerát | Mockup Canva | Šablona Canva | Nahráno | Poznámka |
+|---|---|---|---|---|---|
+| v15 smaragdová | 4516268309 | DAHLmKmKC-U | DAHLmO97K28 | 29. 11. 2026 | hlavní fotka původní, fotky 2–7 = mockup str. 2–7, foto 8 = mockup str. 1 |
