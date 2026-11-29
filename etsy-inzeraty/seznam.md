@@ -5,3 +5,4 @@ Každá složka = jeden inzerát, fotky přesně tak, jak jsou na Etsy (fotka 1 
 | Verze | Inzerát | Mockup Canva | Šablona Canva | Nahráno | Poznámka |
 |---|---|---|---|---|---|
 | v15 smaragdová | 4516268309 | DAHLmKmKC-U | DAHLmO97K28 | 29. 11. 2026 | hlavní fotka původní, fotky 2–7 = mockup str. 2–7, foto 8 = mockup str. 1 |
+| v16 vínová | 4516360870 | DAHLnPAdPAg | DAHLnKL7lPY | 29. 11. 2026 | stejně jako v15 |
