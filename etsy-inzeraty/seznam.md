@@ -12,3 +12,9 @@ Každá složka = jeden inzerát, fotky přesně tak, jak jsou na Etsy (fotka 1 
 | v11 bílé růže | 4509037849 | DAHKHKI4goU | DAHKHK5CWuc | 29. 11. 2026 | stejně jako v15 |
 | v10 krémová | 4507749264 | DAHKGwSdDMY | DAHKG0UZ4ls | 29. 11. 2026 | stejně jako v15 |
 | v8 černá a zlatá | 4500974020 | DAHIUQubPfo | DAHIUYbkgLs | 29. 11. 2026 | stejně jako v15 |
+| v7 | 4495464348 | DAHIC8fRI8w | DAHHk0P65U8 | 29. 11. 2026 | stejně jako v15 |
+| v6 černobílá | 4492805289 | DAHHkhh7lBs | DAHHkpLcpU0 | 29. 11. 2026 | stejně jako v15 |
+| v5 zlatá | 4492775610 | DAHHkTbYvVE | DAHHkYVjeeM | 29. 11. 2026 | stejně jako v15 |
+| v4 rose gold | 4481299342 | DAHFnesEf88 | DAHE8hn5Mi0 | 29. 11. 2026 | stejně jako v15 |
+| v3 růžová | 4477434447 | DAHE8eD2bZs | DAHE2nd_h-0 | 29. 11. 2026 | stejně jako v15 |
+| v2 pastelová s květy | 4476869490 | DAHE2TdzkU4 | DAHExhG9-II | 30. 11. 2026 | nový styl: všech 8 stran mockupu = fotky 1–8 (str. 1 hlavní), staré smazány |
