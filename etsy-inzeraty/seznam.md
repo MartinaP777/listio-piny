@@ -18,3 +18,4 @@ Každá složka = jeden inzerát, fotky přesně tak, jak jsou na Etsy (fotka 1 
 | v4 rose gold | 4481299342 | DAHFnesEf88 | DAHE8hn5Mi0 | 29. 11. 2026 | stejně jako v15 |
 | v3 růžová | 4477434447 | DAHE8eD2bZs | DAHE2nd_h-0 | 29. 11. 2026 | stejně jako v15 |
 | v2 pastelová s květy | 4476869490 | DAHE2TdzkU4 | DAHExhG9-II | 30. 11. 2026 | nový styl: všech 8 stran mockupu = fotky 1–8 (str. 1 hlavní), staré smazány |
+| v9 červená | 4501944068 | DAHJFlA8rSY | DAHJFtvoGa4 | 30. 11. 2026 | stejně jako v15 |
